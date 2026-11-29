@@ -4,6 +4,8 @@ Android Chrome 및 iPhone Safari에서 접속할 웹 빌드입니다.
 
 게임 접속 주소: **https://dkenldlqfur.github.io/cds_web/**
 
+**1.4.19** — 스핑크스의 시작 수수께끼는 직접 풀고, 다리 수 계산 세 문제 모두 참모 조언을 받을 수 있도록 수정했습니다. 전리품 창 하단 버튼의 크기와 위치도 바로잡았습니다. [Windows·macOS 1.4.19 변경 내역](https://github.com/dkenldlqfur/CDS95_Windows/releases/tag/v1.4.19).
+
 2026-11-29 **1.4.18** — 구버전 백동수 세이브의 설이화 초상화 호환성을 복구했습니다. Windows Compatibility 화면 초기화 조건을 수정하고 Windows·웹 종료 진단에 실제 프레임과 입력 대기 상태를 추가했습니다. [Windows·macOS 1.4.18 변경 내역](https://github.com/dkenldlqfur/CDS95_Windows/releases/tag/v1.4.18).
 
 2026-11-29 **1.4.17** — 맹선 개조 메뉴 뒤에 계속 남던 함선 미리보기를 제거했습니다. 돛 추가·돛 종류 변경 작업의 미리보기와 맹선의 돛 제한, 지역 21의 개조 허용 조건은 유지합니다. 포함된 C++ 소스의 변경도 macOS·웹 빌드 캐시 검사에 반영합니다. [Windows·macOS 1.4.17 변경 내역](https://github.com/dkenldlqfur/CDS95_Windows/releases/tag/v1.4.17).
