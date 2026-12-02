@@ -52,8 +52,8 @@
     {
       "url": "assets/core/HISTCHR.CDS",
       "path": "/cds95/HISTCHR.CDS",
-      "size": 17893,
-      "sha256": "8c0ffc45981d25539b64cf7032d8dfbb15804ba6fcc3eb1b0bdb5b574a4f96bd",
+      "size": 17983,
+      "sha256": "fb111aae28b7fa05949d07dd8044301028ee12d4ddc8401cb630f52d03881f98",
       "aliases": [],
       "deferred": false
     },
@@ -295,8 +295,8 @@
     {
       "url": "assets/data/records/cities.json",
       "path": "/cds95/data/records/cities.json",
-      "size": 177903,
-      "sha256": "00274e497a4b8bbdfba5e850809826789aaab3e81cb89b0a38e988a479a16a7f",
+      "size": 178129,
+      "sha256": "e54fe4a6d1bff2d1bbf3bcc5f55ed3fc1a925a915b97f8eaf9fa4587c0147c3d",
       "aliases": [],
       "deferred": false
     },
@@ -367,8 +367,8 @@
     {
       "url": "assets/data/records/items.json",
       "path": "/cds95/data/records/items.json",
-      "size": 78517,
-      "sha256": "53c438349629f6b729ef2787c77e403dd9ccc47bbfc114eaeaa789dfb18e37ea",
+      "size": 78826,
+      "sha256": "73aa9cd63223da629d64925448d82eadabf6cc0d746851101a1fa58b703b7479",
       "aliases": [],
       "deferred": false
     },
@@ -1392,20 +1392,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23533148,
-      "sha256": "911ff41fe3ace8c65a5459c3a277f5ac12da0e592d04ae90cf2dd7b65863daba",
+      "size": 23560044,
+      "sha256": "d3478b5263a7eae7e6f481923cf36d6bb093531ce861a079669f98881c98687a",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2105172,
-      "sha256": "260adfdd2958ba6cad173859e9357dc832c2812ad79c2e599755ceba97b1eb65",
+      "size": 2107076,
+      "sha256": "74ec8bd5b5503d9e4dede7a41e885a9d545eadacb5bbaf1f52fc4b3885497e48",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 11118100,
-      "sha256": "f862fc8aa10a6e5972a7bcc0bcb457799d1720e88f79d9a2d069096d9da67227",
+      "size": 11169220,
+      "sha256": "b7d367dadc3b536f9957e0c7c67d4a4b96f5060f4dd20c75790d2b8d5168cbac",
       "deferred": false
     },
     {
@@ -1590,8 +1590,8 @@
     },
     {
       "url": "assets-hint_illustrations.pck",
-      "size": 4947540,
-      "sha256": "0578c4e0a3ee9c8fd0975776386a86c2b96dd4b9219c100655064ea33668a6ee",
+      "size": 5189112,
+      "sha256": "5bd85268c9ec53bccc47e7aa3fe14a0dc3c766527c779051f81441bc48e8766b",
       "deferred": false
     },
     {
