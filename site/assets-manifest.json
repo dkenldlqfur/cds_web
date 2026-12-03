@@ -1393,19 +1393,19 @@
     {
       "url": "index.pck",
       "size": 23560044,
-      "sha256": "d3478b5263a7eae7e6f481923cf36d6bb093531ce861a079669f98881c98687a",
+      "sha256": "2b731c182906045e65221c28a3673575412e5c787e7d9005262bc0b6d958a04b",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
       "size": 2107076,
-      "sha256": "74ec8bd5b5503d9e4dede7a41e885a9d545eadacb5bbaf1f52fc4b3885497e48",
+      "sha256": "082adf1b307e901b3fa71017beccf6ed212dca86f29eeb39e562b6b0ba0c4cd3",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 11169220,
-      "sha256": "b7d367dadc3b536f9957e0c7c67d4a4b96f5060f4dd20c75790d2b8d5168cbac",
+      "sha256": "7aa9427fe3fc5eb599480c20a655f4c368ad6835bfb180d5b00aeda433b32423",
       "deferred": false
     },
     {
@@ -1613,13 +1613,13 @@
     },
     {
       "url": "assets-mpcg.pck",
-      "size": 31171376,
-      "sha256": "ce0fcca64bfa6a06f5f8a873c6a437058dc7a2ed7efa0e93a6f86ae79217347b",
+      "size": 31141440,
+      "sha256": "11aeba145eb8f34bbab1dba74a153769700ecec1a358c0a6e2bd52dcf3ac7609",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-mpcg.pck",
-        "size": 5750592,
-        "sha256": "dfa5747632096cbeebabc799d481c449457271dce14ee85ce68a1a7bbba7512d"
+        "size": 5762784,
+        "sha256": "e270bf6b781c642e6c839d5367cd31fb49691d97c5964d9534ea49751d062261"
       }
     },
     {
