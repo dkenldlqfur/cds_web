@@ -989,7 +989,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54183,
-      "sha256": "2a18007ec693c9227b9101d5c04aa66da7fb0a3f8284fc29498cb854f09c1e32"
+      "sha256": "d9c78edeb6ab2a6e752b53dce97daabafb5b79f01931e3b8f2a30a41ccc4d6e1"
     },
     {
       "path": "assets-misc.pck",
@@ -1039,12 +1039,12 @@
     {
       "path": "build-version.json",
       "size": 9604,
-      "sha256": "fcd544249b6b5dc5cb14900a3a9c9c9c016020a934460ad1af6a2b56798d5b91"
+      "sha256": "fcaa15cf37407e8eefac585d74d96ef28284374a74832f5fcaabcb58ba7c6c73"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10832628,
-      "sha256": "395934c66e510082d7a00cc0a48af94bbfc6b703be839b51b1a8605c7a0b3c96"
+      "size": 10832633,
+      "sha256": "96fd8d92431d6987d71353ab701f93186031a12c1fbc791f817e5900c650350b"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1054,12 +1054,12 @@
     {
       "path": "game-data.pck",
       "size": 11169540,
-      "sha256": "c0913836eae0551061182e994552a63f9c76b2386d881168c7b2882597426974"
+      "sha256": "ae4ca990527dfed75d017132c7cc213338e3093c375b24821e2e2c6dfd4bd85e"
     },
     {
       "path": "gameplay.pck",
       "size": 2107076,
-      "sha256": "2758ab2d33532449a60ff65a4af1a3f2d4f54d587b98d4c0c66385ba470bc98d"
+      "sha256": "3e6c26513881421d2b189dca59a6bb49b983058a6b54bbded629e78cd293ed7f"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1079,7 +1079,7 @@
     {
       "path": "index.html",
       "size": 92330,
-      "sha256": "ea4c681a2a85eb2c39ad3fce35eda11935298376dbd1f6eb2f51500f9b704a4c"
+      "sha256": "1b88698a5de2026906840bef0fc6525ac5b425bca77653eeac5540954853d9a7"
     },
     {
       "path": "index.icon.png",
@@ -1094,7 +1094,7 @@
     {
       "path": "index.pck",
       "size": 23560044,
-      "sha256": "8845deb2885f9005089b53f0428b1626818d9c5b69e6e5b01b8b0094a378b956"
+      "sha256": "386ff020cde2ef6010ddec28bb86a5ec393d12f6fb44e5bbd58ef073cf758807"
     },
     {
       "path": "index.png",
