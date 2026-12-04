@@ -7,6 +7,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "LICENSE.DroidSans.txt",
+      "size": 581,
+      "sha256": "d0588452395c674334105d9a39e4d8627c66080f45491013e877139581a78ed1"
+    },
+    {
+      "path": "LICENSE.Godot.txt",
+      "size": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
       "path": "assets/core/BALANCE.CDS",
       "size": 115363,
       "sha256": "fcb63b2d3eaf2605ab469bae7895d05a06739acac9b1fd34fe54415c5470a2c8"
@@ -979,7 +989,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54183,
-      "sha256": "6b7381ecc8ef8579e2bc85724905adbf2021e7899976790182159392d9a4d2b7"
+      "sha256": "2a18007ec693c9227b9101d5c04aa66da7fb0a3f8284fc29498cb854f09c1e32"
     },
     {
       "path": "assets-misc.pck",
@@ -1029,12 +1039,12 @@
     {
       "path": "build-version.json",
       "size": 9604,
-      "sha256": "6478ea4500271f108e6c1087fd4825016efb3dd12287a6c3db50ae1ccdf02764"
+      "sha256": "fcd544249b6b5dc5cb14900a3a9c9c9c016020a934460ad1af6a2b56798d5b91"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10832606,
-      "sha256": "43a4d4138b232d5120223271a675841a22e1a4f5a1bf0f5beb40b864c88accf0"
+      "size": 10832628,
+      "sha256": "395934c66e510082d7a00cc0a48af94bbfc6b703be839b51b1a8605c7a0b3c96"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1043,13 +1053,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 11169700,
-      "sha256": "d1f51d1997239f6cd11f8c790b98d3ed1093e53c02883e1053c482247085e91b"
+      "size": 11169540,
+      "sha256": "c0913836eae0551061182e994552a63f9c76b2386d881168c7b2882597426974"
     },
     {
       "path": "gameplay.pck",
       "size": 2107076,
-      "sha256": "f55d8588f1d6115f6dab4e15321e3a27fffea5a29d15b61b279d40b27a1c68f5"
+      "sha256": "2758ab2d33532449a60ff65a4af1a3f2d4f54d587b98d4c0c66385ba470bc98d"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1069,7 +1079,7 @@
     {
       "path": "index.html",
       "size": 92330,
-      "sha256": "6667beaa49bcaad0754026b9fd4aafa4613e7cebc69684ffa2ac3568996e6827"
+      "sha256": "ea4c681a2a85eb2c39ad3fce35eda11935298376dbd1f6eb2f51500f9b704a4c"
     },
     {
       "path": "index.icon.png",
@@ -1084,7 +1094,7 @@
     {
       "path": "index.pck",
       "size": 23560044,
-      "sha256": "a3c67c562ab91ba80d94d49e98aec17ae9a089f69cccf59c6052a4754d77e232"
+      "sha256": "8845deb2885f9005089b53f0428b1626818d9c5b69e6e5b01b8b0094a378b956"
     },
     {
       "path": "index.png",
@@ -1105,16 +1115,6 @@
       "path": "isolation-sw.js",
       "size": 3441,
       "sha256": "22a16433ffcd1c12e7e47244a25f8b561c590a1ef6cca80aadfa8863a4ed05ab"
-    },
-    {
-      "path": "LICENSE.DroidSans.txt",
-      "size": 581,
-      "sha256": "d0588452395c674334105d9a39e4d8627c66080f45491013e877139581a78ed1"
-    },
-    {
-      "path": "LICENSE.Godot.txt",
-      "size": 1149,
-      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
     },
     {
       "path": "mobile/assets-cities.001.pck",
