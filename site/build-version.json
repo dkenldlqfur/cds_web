@@ -1,25 +1,25 @@
 {
-  "version": "1.4.25",
+  "version": "1.4.26",
   "channel": "public",
-  "built_at": "2026-12-04T16:55:12.995340+00:00",
-  "pck_sha256": "386ff020cde2ef6010ddec28bb86a5ec393d12f6fb44e5bbd58ef073cf758807",
+  "built_at": "2026-12-05T02:50:58.003022+00:00",
+  "pck_sha256": "d1e58c0ba02e5f63387d62e72ce75ad9a27c55ba9802c3f7430c62e6ab77afea",
   "packs": [
     {
       "url": "index.pck",
       "size": 23560044,
-      "sha256": "386ff020cde2ef6010ddec28bb86a5ec393d12f6fb44e5bbd58ef073cf758807",
+      "sha256": "d1e58c0ba02e5f63387d62e72ce75ad9a27c55ba9802c3f7430c62e6ab77afea",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
       "size": 2107076,
-      "sha256": "3e6c26513881421d2b189dca59a6bb49b983058a6b54bbded629e78cd293ed7f",
+      "sha256": "13813161c2fad8ab4508578564e2252bc07a2a356329f4cfc86383bb4fcd9482",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 11169540,
-      "sha256": "ae4ca990527dfed75d017132c7cc213338e3093c375b24821e2e2c6dfd4bd85e",
+      "sha256": "77bdc47d20c1164a6b9b5bcca700286dd8b33eb2c9f135060da7f8d15d7abb5b",
       "deferred": false
     },
     {
@@ -290,5 +290,5 @@
       "deferred": true
     }
   ],
-  "native_sha256": "96fd8d92431d6987d71353ab701f93186031a12c1fbc791f817e5900c650350b"
+  "native_sha256": "fbe01aac4741ad30bb4be314fae0b4bd91ff6f617b5122573dfcd78ea641b960"
 }
