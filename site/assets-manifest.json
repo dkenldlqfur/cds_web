@@ -1393,19 +1393,19 @@
     {
       "url": "index.pck",
       "size": 23560828,
-      "sha256": "af747e3235aa5112c7f65348146f0e713495515b5ba8a73335d290c11a0a7ae9",
+      "sha256": "359c9e6deb1f4d68e4270cfd18c0f048bfa54bb819099a7424bc251e96366214",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2107556,
-      "sha256": "17858483c7cc96cb73b3844be3919b9b19ea8576e05e00a63db1fbd72da8b5d0",
+      "size": 2108388,
+      "sha256": "32a382a11d1904be86be7e992a1aa677c48e04bb33d712279c5ef4e38f44b2cb",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 11170660,
-      "sha256": "98f7de72dba466bb5f996bd972d19e9b07333a5c449d69a5ae18b04206eac45e",
+      "sha256": "6372164c7a8eb1522046ae1a52e35a70c32bc85f73a28511965ce78a52e93ee5",
       "deferred": false
     },
     {
