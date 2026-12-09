@@ -1392,20 +1392,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23560828,
-      "sha256": "37548707f0183043da14fc794d6a8f4eda82ac15b8135c96fa349abfefe5b24e",
+      "size": 23560956,
+      "sha256": "1399e178fc251d577237ef1f87ecc7e9c373723d658fd40676a3c54a06faa0d8",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
       "size": 2108388,
-      "sha256": "25d80e29ea348ecaa45b2847f75334268d9128383ca2f45c3a29ddaadca41828",
+      "sha256": "5176fb7f7237cf15e3875de76db25e48dbfb59bf3568b20b0667b27f0728c76a",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 11170660,
-      "sha256": "726677b7a7cd87716aa2f733257c0d1350a1f964410383d53a11d3c5f7ea055a",
+      "sha256": "e2b6d677406ef1e8a63185a4ed55942e5bb13bd8d16d3f2e1fc87c88d64e1602",
       "deferred": false
     },
     {
