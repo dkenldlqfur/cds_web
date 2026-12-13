@@ -62,10 +62,7 @@
       "path": "/cds95/LANDDATA.CDS",
       "size": 1404141,
       "sha256": "c89f502309edbc4aa164e945e12a33f4309d4b97b4aee0bdec108bdac9add5de",
-      "aliases": [
-        "/cds95/LandData.CDS",
-        "/cds95/Landdata.cds"
-      ],
+      "aliases": [],
       "deferred": false
     },
     {
@@ -137,9 +134,7 @@
       "path": "/cds95/SCOMBAT.CDS",
       "size": 681240,
       "sha256": "3b9129adc843fbee2f36643c92655d37c18807d9cabaa60d22853b98b35a7c02",
-      "aliases": [
-        "/cds95/SCombat.cds"
-      ],
+      "aliases": [],
       "deferred": false
     },
     {
@@ -223,8 +218,8 @@
     {
       "url": "assets/data/story.json",
       "path": "/cds95/data/story.json",
-      "size": 1981,
-      "sha256": "7a00376b841df6ca0c6e265fee923274f6c15f2b16fca2f9205ebbf23fe5ca51",
+      "size": 1883,
+      "sha256": "6768250d403d517a415b5cb1b5f68530d5d0fa5172e6cbce94692b9571d926c0",
       "aliases": [],
       "deferred": false
     },
@@ -311,8 +306,8 @@
     {
       "url": "assets/data/records/creation_occupations.json",
       "path": "/cds95/data/records/creation_occupations.json",
-      "size": 1578,
-      "sha256": "fc6caae3e782e842ed96729d0be3636f75347c1f445ffef530c514589f5fd864",
+      "size": 3106,
+      "sha256": "90eb7575c4a35964824515f53e8efcbf4ad4b1c98846c7a35cc7df1b6190e2a7",
       "aliases": [],
       "deferred": false
     },
@@ -1392,20 +1387,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23560956,
-      "sha256": "1844f8826159693032d9fec5b65858d68f177f81b7a6dc474c476bfe636b63c5",
+      "size": 23593024,
+      "sha256": "19d4f7b158359c67a383cf448119739b46b07ad33fcb357673a55030e3cb74b5",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2108388,
-      "sha256": "a800b19ee5fa053b526a1f1ad0bd4152bfa3f54b5351479b73e362ce97c2adba",
+      "size": 2249636,
+      "sha256": "2a5a8a4bd1ecfc3a695d7a1a5cb88e81ece9d9419ae88700094676d5647ac519",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 11170660,
-      "sha256": "81a08c8e1ad35f7d36622612f36b677841a5b1017c4ba7726088c769169564a4",
+      "size": 14206208,
+      "sha256": "eac01951ec7d59ea60b76e7e3261157725ab1aa8683a0b7861e09886e56ea235",
       "deferred": false
     },
     {
