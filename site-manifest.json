@@ -178,8 +178,8 @@
     },
     {
       "path": "assets/data/records/cities.json",
-      "size": 178129,
-      "sha256": "e54fe4a6d1bff2d1bbf3bcc5f55ed3fc1a925a915b97f8eaf9fa4587c0147c3d"
+      "size": 178132,
+      "sha256": "994023ffabb0c8c1307d122182df29e0c295592f275bc749220853277934b33b"
     },
     {
       "path": "assets/data/records/creation_age_adjustments.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "assets/data/records/items.json",
-      "size": 78826,
-      "sha256": "73aa9cd63223da629d64925448d82eadabf6cc0d746851101a1fa58b703b7479"
+      "size": 80242,
+      "sha256": "cb731e21feaf8f98af65fb316318b4c478d3bb03c3a3e6879c8847d5fa540f38"
     },
     {
       "path": "assets/data/records/nations.json",
@@ -1124,7 +1124,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54074,
-      "sha256": "67986217a8a61e7095585ac61d4d8f628c54ed366d27497778b04d81a4553751"
+      "sha256": "4c8120594ee3cc3c23692051d54a645bffa132f69ae3817c3c79407132a0253f"
     },
     {
       "path": "assets-misc.pck",
@@ -1174,12 +1174,12 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "970f75e1ed1d072c08dcd1495dc50a4291a466dfb678dd04cca7d4fbfee65782"
+      "sha256": "5a6114ea98db359a9893f6eacad50250d2c06e202c3a2e16d71b2cd7eab898c6"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10661132,
-      "sha256": "6ba85ffbae9ba91b67433b9baa79f0a370faebea83dd0257bf6d313dc7879963"
+      "size": 10692955,
+      "sha256": "5125a013ceca025d94db4c6bed791f7bb4533229571819007d34b04e6eb85c64"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1188,13 +1188,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14206208,
-      "sha256": "eac01951ec7d59ea60b76e7e3261157725ab1aa8683a0b7861e09886e56ea235"
+      "size": 14217072,
+      "sha256": "90b999783f2981424252bf473d742587a5022e4bd45f9ebdea5d4236fb03bf0b"
     },
     {
       "path": "gameplay.pck",
-      "size": 2249636,
-      "sha256": "2a5a8a4bd1ecfc3a695d7a1a5cb88e81ece9d9419ae88700094676d5647ac519"
+      "size": 2255316,
+      "sha256": "096e9f804b22f5ed15dacb38bf511bdc4383256c37dbb7fbfa747fc8c57da135"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1214,7 +1214,7 @@
     {
       "path": "index.html",
       "size": 92267,
-      "sha256": "2077e425f261c1536a4dfae3c3be5befc37a3bb56a4c4a12f31cbc4cfe015c37"
+      "sha256": "ed93e2a2420d7c1f9101f79318a9fc360fea5550c28cd50d7811a13b34ea0ff5"
     },
     {
       "path": "index.icon.png",
@@ -1228,8 +1228,8 @@
     },
     {
       "path": "index.pck",
-      "size": 23593024,
-      "sha256": "19d4f7b158359c67a383cf448119739b46b07ad33fcb357673a55030e3cb74b5"
+      "size": 23595568,
+      "sha256": "23d904d58d288aa8444ac22d5ef4091d8820180634967d7b413636b073097d19"
     },
     {
       "path": "index.png",
