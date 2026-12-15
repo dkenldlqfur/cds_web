@@ -1,25 +1,25 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "channel": "public",
-  "built_at": "2026-12-14T16:23:30.343603+00:00",
-  "pck_sha256": "0b81d1c10835602bdd02181349b0dbc835ca0d2c43ab85b87048e603c3113e71",
+  "built_at": "2026-12-15T17:57:48.163805+00:00",
+  "pck_sha256": "4a953b045665fbabd529189dd6b3428d1c8fe0bf37a24abe5734d5e8cade3f36",
   "packs": [
     {
       "url": "index.pck",
-      "size": 23595568,
-      "sha256": "0b81d1c10835602bdd02181349b0dbc835ca0d2c43ab85b87048e603c3113e71",
+      "size": 23613168,
+      "sha256": "4a953b045665fbabd529189dd6b3428d1c8fe0bf37a24abe5734d5e8cade3f36",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2255316,
-      "sha256": "ab6d594fba98b7eb866a2c558ec27b67513b0ede385c428adc6ee6f8f7760b39",
+      "size": 2256020,
+      "sha256": "ed57a98dd17345a9014b2906f2530466d1f6d6b460eb2dd5105e7c15b9e6a756",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14217072,
-      "sha256": "9f50c0fc9d57788ddc3460bb6718956d1a42ac16c8fea5b7e57506a397a25399",
+      "size": 14338752,
+      "sha256": "8fde672f396d9bf2904d0d594acbb6ff01df37636bef8f79b63b102d0c90b222",
       "deferred": false
     },
     {
@@ -210,13 +210,13 @@
     },
     {
       "url": "assets-item_images.pck",
-      "size": 11681932,
-      "sha256": "e40a8ecb1a2cfddedf413b99ae86d72a625f91b37165bc627203a7ece86486c6",
+      "size": 11842668,
+      "sha256": "d3c51176e9cecfdf29036424270bf2db9842a7e102524d4cec59c2525a2acfc6",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-item_images.pck",
-        "size": 4669244,
-        "sha256": "e59cc44492f37d62384b2e6bc83523023b85634beec044857a1d9c4779fa0d22"
+        "size": 4730716,
+        "sha256": "6cac69ed6c088d8af8a7a5eb5af0df757670b29109abf6e0c14a1ffa92aba85d"
       }
     },
     {
@@ -290,5 +290,5 @@
       "deferred": true
     }
   ],
-  "native_sha256": "45c63d0d0cd65a6d609e1701312b2cab05102c6cdebadb1db39dfc79a342680e"
+  "native_sha256": "dc89035b62a5de6c3e88aa22058be541410a5f419ec2b87a9dbc1b9af11e3099"
 }

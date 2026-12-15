@@ -178,8 +178,8 @@
     },
     {
       "path": "assets/data/records/cities.json",
-      "size": 178132,
-      "sha256": "994023ffabb0c8c1307d122182df29e0c295592f275bc749220853277934b33b"
+      "size": 178237,
+      "sha256": "a125484f7bbacd80e7bd8361cc941506298c9025f1dd8ff74a83e8e4b0e1e809"
     },
     {
       "path": "assets/data/records/creation_age_adjustments.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "assets/data/records/items.json",
-      "size": 80242,
-      "sha256": "cb731e21feaf8f98af65fb316318b4c478d3bb03c3a3e6879c8847d5fa540f38"
+      "size": 92212,
+      "sha256": "a6ec0c6f8dc1d3160b675f464dbc5d6fc30e2fa8a75792998a53651f152e8085"
     },
     {
       "path": "assets/data/records/nations.json",
@@ -1118,13 +1118,13 @@
     },
     {
       "path": "assets-item_images.pck",
-      "size": 11681932,
-      "sha256": "e40a8ecb1a2cfddedf413b99ae86d72a625f91b37165bc627203a7ece86486c6"
+      "size": 11842668,
+      "sha256": "d3c51176e9cecfdf29036424270bf2db9842a7e102524d4cec59c2525a2acfc6"
     },
     {
       "path": "assets-manifest.json",
       "size": 54074,
-      "sha256": "c57b507106ab9a3c89bd6124b8c5f10d7a3e32d3ce71db7830fc167b88edc3cf"
+      "sha256": "03f7b98dfc8ce0019a897b1869a75b7151e8786915ab1019e4a913591741c43f"
     },
     {
       "path": "assets-misc.pck",
@@ -1174,12 +1174,12 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "cafb45d3c83107084fa4e6830caa79876edb27cf27dc56f8e4c4cb243ed9c70e"
+      "sha256": "c75669e7511e95bc4f83e8b537aa143588ee00d2eaa1016abd0a8e509a8830cf"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10694010,
-      "sha256": "45c63d0d0cd65a6d609e1701312b2cab05102c6cdebadb1db39dfc79a342680e"
+      "size": 10694362,
+      "sha256": "dc89035b62a5de6c3e88aa22058be541410a5f419ec2b87a9dbc1b9af11e3099"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1188,13 +1188,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14217072,
-      "sha256": "9f50c0fc9d57788ddc3460bb6718956d1a42ac16c8fea5b7e57506a397a25399"
+      "size": 14338752,
+      "sha256": "8fde672f396d9bf2904d0d594acbb6ff01df37636bef8f79b63b102d0c90b222"
     },
     {
       "path": "gameplay.pck",
-      "size": 2255316,
-      "sha256": "ab6d594fba98b7eb866a2c558ec27b67513b0ede385c428adc6ee6f8f7760b39"
+      "size": 2256020,
+      "sha256": "ed57a98dd17345a9014b2906f2530466d1f6d6b460eb2dd5105e7c15b9e6a756"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1214,7 +1214,7 @@
     {
       "path": "index.html",
       "size": 92267,
-      "sha256": "2731820eec4aaa4188183aa3731171db4325f08bd5c4951ebbf4f2b3683dcb74"
+      "sha256": "ae7ebf7d2d8274b1fc851e5065ed9f3d670f7b4b956d6e213456a03652d9b4e0"
     },
     {
       "path": "index.icon.png",
@@ -1228,8 +1228,8 @@
     },
     {
       "path": "index.pck",
-      "size": 23595568,
-      "sha256": "0b81d1c10835602bdd02181349b0dbc835ca0d2c43ab85b87048e603c3113e71"
+      "size": 23613168,
+      "sha256": "4a953b045665fbabd529189dd6b3428d1c8fe0bf37a24abe5734d5e8cade3f36"
     },
     {
       "path": "index.png",
@@ -1323,8 +1323,8 @@
     },
     {
       "path": "mobile/assets-item_images.pck",
-      "size": 4669244,
-      "sha256": "e59cc44492f37d62384b2e6bc83523023b85634beec044857a1d9c4779fa0d22"
+      "size": 4730716,
+      "sha256": "6cac69ed6c088d8af8a7a5eb5af0df757670b29109abf6e0c14a1ffa92aba85d"
     },
     {
       "path": "mobile/assets-mpcg.pck",
