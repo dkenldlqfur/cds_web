@@ -1124,7 +1124,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54074,
-      "sha256": "620a6c3906b5c172b373ca59f4a3367973b473232494f4eda59d9b25732d208b"
+      "sha256": "3195e288a13bbc6235df6622c4d7899df64744a91f80e8988c7da5a5946a4958"
     },
     {
       "path": "assets-misc.pck",
@@ -1174,12 +1174,12 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "a454a89c801624f0b4a8adf9b8653251b108bd62824ba988bb6b7e1c890d64c5"
+      "sha256": "af12f79cbdfaf078f1adecdbedffc5b49e65d225bf918a9e8ce9a019931ccc64"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10699784,
-      "sha256": "4f596a1d936307eaf5a4ff341c2d3cfc23ce977e3ac81fb9ac3cc74050fbd44d"
+      "size": 10701336,
+      "sha256": "d950ea6d71b577f49caaaad77c766cf0cfa432317af98bec1d4de36679d24092"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1188,13 +1188,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14338624,
-      "sha256": "606c3324e2ad281c9350870648a6320569e361237bab9bb145fdda27deb4006a"
+      "size": 14336240,
+      "sha256": "336a5b0a52800b970980a8045b4f66ff35a01a6f20ae796d9072c2316148d58b"
     },
     {
       "path": "gameplay.pck",
-      "size": 2260716,
-      "sha256": "fefc6f9df4d0690868fd2b68a5f21bcd6011ec074ad59813631ef89dbf35d323"
+      "size": 2436976,
+      "sha256": "6f3697f8f39afdc349d836311c7edb8a512a2bb60b9a4d1f2a43d525677cf826"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1214,7 +1214,7 @@
     {
       "path": "index.html",
       "size": 92267,
-      "sha256": "04c7a65739e1af2270cdf8b5852be71af763d0ece9a8f983fef21f38a50cfbba"
+      "sha256": "704b31313a05d598c300d241e0f59e45b063e55229ac88382360c4228a7abb8a"
     },
     {
       "path": "index.icon.png",
@@ -1228,8 +1228,8 @@
     },
     {
       "path": "index.pck",
-      "size": 23614416,
-      "sha256": "088e5bf8997ff186a3a0c5a941856587721fe76f6633193261ebf4af604502e4"
+      "size": 23627824,
+      "sha256": "b6e6d45b746e875a1241347c4131e415d4a468d47de417c1e2c8daef7bac9f9e"
     },
     {
       "path": "index.png",
