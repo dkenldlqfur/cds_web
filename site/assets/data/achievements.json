@@ -1283,8 +1283,27 @@
       "description_key": "achievement.distance_sea.description"
     },
     {
-      "id": "flagship_refits",
+      "id": "canal_first",
       "number": 27,
+      "category": "navigation",
+      "enabled": true,
+      "hidden": true,
+      "progress_scope": "playthrough",
+      "condition": {
+        "type": "canal_opened",
+        "events": [
+          "canal_opened"
+        ],
+        "parameters": {
+          "minimum": 1
+        }
+      },
+      "title_key": "achievement.canal_first.title",
+      "description_key": "achievement.canal_first.description"
+    },
+    {
+      "id": "flagship_refits",
+      "number": 28,
       "category": "fleet",
       "enabled": true,
       "hidden": true,
@@ -1311,7 +1330,7 @@
     },
     {
       "id": "figurehead_curse_lifted",
-      "number": 28,
+      "number": 29,
       "category": "fleet",
       "enabled": true,
       "hidden": true,
@@ -1337,7 +1356,7 @@
     },
     {
       "id": "flagship_full_repair",
-      "number": 29,
+      "number": 30,
       "category": "fleet",
       "enabled": true,
       "hidden": true,
@@ -1362,7 +1381,7 @@
     },
     {
       "id": "full_fleet_departure",
-      "number": 30,
+      "number": 31,
       "category": "fleet",
       "enabled": true,
       "hidden": true,
@@ -1382,7 +1401,7 @@
     },
     {
       "id": "trade_profit_first",
-      "number": 31,
+      "number": 32,
       "category": "trade",
       "enabled": true,
       "hidden": true,
@@ -1401,7 +1420,7 @@
     },
     {
       "id": "trade_visit_profit",
-      "number": 32,
+      "number": 33,
       "category": "trade",
       "enabled": true,
       "hidden": true,
@@ -1420,7 +1439,7 @@
     },
     {
       "id": "trade_cumulative_profit",
-      "number": 33,
+      "number": 34,
       "category": "trade",
       "enabled": true,
       "hidden": true,
@@ -1440,7 +1459,7 @@
     },
     {
       "id": "trade_single_commodity_profit",
-      "number": 34,
+      "number": 35,
       "category": "trade",
       "enabled": true,
       "hidden": true,
@@ -1461,7 +1480,7 @@
     },
     {
       "id": "bargain_trade_first",
-      "number": 35,
+      "number": 36,
       "category": "trade",
       "enabled": true,
       "hidden": true,
@@ -1482,7 +1501,7 @@
     },
     {
       "id": "sea_victory_first",
-      "number": 36,
+      "number": 37,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1503,7 +1522,7 @@
     },
     {
       "id": "land_victory_first",
-      "number": 37,
+      "number": 38,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1524,7 +1543,7 @@
     },
     {
       "id": "duel_victory_first",
-      "number": 38,
+      "number": 39,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1545,7 +1564,7 @@
     },
     {
       "id": "sea_victory_no_ship_loss",
-      "number": 39,
+      "number": 40,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1567,7 +1586,7 @@
     },
     {
       "id": "sea_victory_outnumbered",
-      "number": 40,
+      "number": 41,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1588,7 +1607,7 @@
     },
     {
       "id": "damaged_flagship_return",
-      "number": 41,
+      "number": 42,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1619,7 +1638,7 @@
     },
     {
       "id": "duel_low_body_part_health",
-      "number": 42,
+      "number": 43,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1648,7 +1667,7 @@
     },
     {
       "id": "sea_monsters_all",
-      "number": 43,
+      "number": 44,
       "category": "combat",
       "enabled": true,
       "hidden": true,
@@ -1670,7 +1689,7 @@
     },
     {
       "id": "crew_hire_first",
-      "number": 44,
+      "number": 45,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1697,7 +1716,7 @@
     },
     {
       "id": "crew_roles_all",
-      "number": 45,
+      "number": 46,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1718,7 +1737,7 @@
     },
     {
       "id": "sponsor_contract_first",
-      "number": 46,
+      "number": 47,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1738,7 +1757,7 @@
     },
     {
       "id": "inspector_bribe_first",
-      "number": 47,
+      "number": 48,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1758,7 +1777,7 @@
     },
     {
       "id": "crew_long_service",
-      "number": 48,
+      "number": 49,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1788,7 +1807,7 @@
     },
     {
       "id": "barmaid_affection_max",
-      "number": 49,
+      "number": 50,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1808,7 +1827,7 @@
     },
     {
       "id": "child_birth",
-      "number": 50,
+      "number": 51,
       "category": "people",
       "enabled": true,
       "hidden": true,
@@ -1830,7 +1849,7 @@
     },
     {
       "id": "item_clue_first",
-      "number": 51,
+      "number": 52,
       "category": "items",
       "enabled": true,
       "hidden": true,
@@ -1851,7 +1870,7 @@
     },
     {
       "id": "mediterranean_seduction_all",
-      "number": 52,
+      "number": 53,
       "category": "items",
       "enabled": true,
       "hidden": true,
@@ -1872,7 +1891,7 @@
     },
     {
       "id": "navigation_equipment_all",
-      "number": 53,
+      "number": 54,
       "category": "items",
       "enabled": true,
       "hidden": true,
@@ -1892,7 +1911,7 @@
     },
     {
       "id": "achievements_all",
-      "number": 54,
+      "number": 55,
       "category": "completion",
       "enabled": true,
       "hidden": true,
@@ -1931,6 +1950,7 @@
             "waterless_return",
             "port_cultures",
             "distance_sea",
+            "canal_first",
             "flagship_refits",
             "figurehead_curse_lifted",
             "flagship_full_repair",

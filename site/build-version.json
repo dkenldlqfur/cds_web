@@ -1,31 +1,31 @@
 {
-  "version": "1.5.7",
+  "version": "1.5.8",
   "channel": "public",
-  "built_at": "2026-12-23T16:59:33.854284+00:00",
-  "pck_sha256": "d32df0733d027562688fcc8da627edff13b126d723d04149e409d0796ba0b71d",
+  "built_at": "2026-12-23T19:32:37.048795+00:00",
+  "pck_sha256": "51ed87e77ce2d212383a14e7d2aa32edf6bc14f750ce0886e16f6afb040f6e45",
   "packs": [
     {
       "url": "index.pck",
-      "size": 24031064,
-      "sha256": "d32df0733d027562688fcc8da627edff13b126d723d04149e409d0796ba0b71d",
+      "size": 24027336,
+      "sha256": "51ed87e77ce2d212383a14e7d2aa32edf6bc14f750ce0886e16f6afb040f6e45",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2516572,
-      "sha256": "10862019066d0cb08e2dbf54690fc40891b43a460ed78454cce5b1ac3b865466",
+      "size": 2517852,
+      "sha256": "52357ff5ba87bda084e4fbfe87e7a8a66df16ed3bdc4cb54f88189fdd6968531",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14348880,
-      "sha256": "76824951680c00ff0c771f877ccb9b52a1c5953189d64813497f0105d1103fd1",
+      "size": 14349168,
+      "sha256": "5155596fc7e0c3d3604b92fdaa34f0a527e122dfdd2def15d9fae104aa081489",
       "deferred": false
     },
     {
       "url": "assets-achievements.pck",
-      "size": 216760,
-      "sha256": "d55654469871641a6c8983596f1b9e72620d2e36564ca4299bbd4e4066b98871",
+      "size": 222456,
+      "sha256": "b707edd8d01237f79b3f25c296dfa96f4ba8ef5414853d23a4c1db96a69bada4",
       "deferred": false
     },
     {
@@ -290,5 +290,5 @@
       "deferred": true
     }
   ],
-  "native_sha256": "6b69616254e1832e976c140246e1c8c90a33718d68f2a1a91fa33ae77791b21b"
+  "native_sha256": "f14d77142cc0e3c73d37465de7eb20c1bcfd19b5db47ae91ac0a6fa7b5bcb633"
 }

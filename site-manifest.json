@@ -138,8 +138,8 @@
     },
     {
       "path": "assets/data/achievements.json",
-      "size": 51857,
-      "sha256": "f185a329d455f0013fc628fc48b72f41b9c5043ddfcfe01b24eaaa75f939e3fd"
+      "size": 52370,
+      "sha256": "dc886859f97be0ff281e53383e482bc368241b2783f92e043d9b65fa0de28722"
     },
     {
       "path": "assets/data/records/appearance_adjustments.json",
@@ -1018,8 +1018,8 @@
     },
     {
       "path": "assets-achievements.pck",
-      "size": 216760,
-      "sha256": "d55654469871641a6c8983596f1b9e72620d2e36564ca4299bbd4e4066b98871"
+      "size": 222456,
+      "sha256": "b707edd8d01237f79b3f25c296dfa96f4ba8ef5414853d23a4c1db96a69bada4"
     },
     {
       "path": "assets-bgm.001.pck",
@@ -1129,7 +1129,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54355,
-      "sha256": "e5d2712ada03c143b0d106e42ab2d83fd9fae4d92ab5d0d8d2fd88cbca4261d7"
+      "sha256": "0ec6b3d8b92dd9f2be2d92f472942c0de7aa1c00d3b5844ce71ff5ad1f8bdb82"
     },
     {
       "path": "assets-misc.pck",
@@ -1179,12 +1179,12 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "5de64603664aa92f5fdef0543ad038c9bf5757e3e3ca90b3db01363b83b3d63f"
+      "sha256": "02ba8b4699427f2156e54791ed5fae555cf44918673ae3f19d6c659a66b1ff80"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10747836,
-      "sha256": "6b69616254e1832e976c140246e1c8c90a33718d68f2a1a91fa33ae77791b21b"
+      "size": 10755901,
+      "sha256": "f14d77142cc0e3c73d37465de7eb20c1bcfd19b5db47ae91ac0a6fa7b5bcb633"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1193,13 +1193,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14348880,
-      "sha256": "76824951680c00ff0c771f877ccb9b52a1c5953189d64813497f0105d1103fd1"
+      "size": 14349168,
+      "sha256": "5155596fc7e0c3d3604b92fdaa34f0a527e122dfdd2def15d9fae104aa081489"
     },
     {
       "path": "gameplay.pck",
-      "size": 2516572,
-      "sha256": "10862019066d0cb08e2dbf54690fc40891b43a460ed78454cce5b1ac3b865466"
+      "size": 2517852,
+      "sha256": "52357ff5ba87bda084e4fbfe87e7a8a66df16ed3bdc4cb54f88189fdd6968531"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1219,7 +1219,7 @@
     {
       "path": "index.html",
       "size": 92482,
-      "sha256": "59cda1ca288fcaa8e7a10057581439b88f7d2b77fcc49a995d1d468e7e4ed213"
+      "sha256": "6ccd2ae2605cd8e3ff0fb870d50848dffbef2512e4639b3e5cbe74a43129bc18"
     },
     {
       "path": "index.icon.png",
@@ -1233,8 +1233,8 @@
     },
     {
       "path": "index.pck",
-      "size": 24031064,
-      "sha256": "d32df0733d027562688fcc8da627edff13b126d723d04149e409d0796ba0b71d"
+      "size": 24027336,
+      "sha256": "51ed87e77ce2d212383a14e7d2aa32edf6bc14f750ce0886e16f6afb040f6e45"
     },
     {
       "path": "index.png",
