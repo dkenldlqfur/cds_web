@@ -177,7 +177,7 @@
       "url": "assets/core/WORLD.CDS",
       "path": "/cds95/WORLD.CDS",
       "size": 6250000,
-      "sha256": "4c9719caafc2a32d65821d8418a7531572042ce43d84f5aabd49671fca6e72ce",
+      "sha256": "9767aae6ace8cebc22cde68a7139134d3724c9b5d6482627ce8af55a6bf30c35",
       "aliases": [],
       "deferred": false
     },
@@ -296,6 +296,14 @@
       "deferred": false
     },
     {
+      "url": "assets/data/records/common_people.json",
+      "path": "/cds95/data/records/common_people.json",
+      "size": 1110,
+      "sha256": "07baf3825752f08b9aa9c4c8f346f80a12197b784d8116f01507ab92c815fd38",
+      "aliases": [],
+      "deferred": false
+    },
+    {
       "url": "assets/data/records/creation_age_adjustments.json",
       "path": "/cds95/data/records/creation_age_adjustments.json",
       "size": 464,
@@ -394,8 +402,8 @@
     {
       "url": "assets/data/records/person_portraits.json",
       "path": "/cds95/data/records/person_portraits.json",
-      "size": 7517,
-      "sha256": "628c8bf7f18d99bb1601872efe06103255423a512e0bec0c7fb25074eacacf09",
+      "size": 7755,
+      "sha256": "7e2b4d190d3b5a3047885125a0e44712b097a7acfdaf0c84884150cd6705a018",
       "aliases": [],
       "deferred": false
     },
@@ -1387,20 +1395,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23627824,
-      "sha256": "d109bfd45a1f50bc3680c17f364d9306364f10c118338dac07a1cfcc02900f9e",
+      "size": 24031064,
+      "sha256": "d32df0733d027562688fcc8da627edff13b126d723d04149e409d0796ba0b71d",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2436976,
-      "sha256": "54c099f0344e8c8188c8a4818194bfa3293f21b28df94683a918dd7845a2e004",
+      "size": 2516572,
+      "sha256": "10862019066d0cb08e2dbf54690fc40891b43a460ed78454cce5b1ac3b865466",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14336240,
-      "sha256": "9ecdd330600246a3b4a30394905e54c54f4b0576ec28e57b464cf0c48af4de32",
+      "size": 14348880,
+      "sha256": "76824951680c00ff0c771f877ccb9b52a1c5953189d64813497f0105d1103fd1",
       "deferred": false
     },
     {
@@ -1631,13 +1639,13 @@
     },
     {
       "url": "assets-portraits.pck",
-      "size": 28031920,
-      "sha256": "466a76c4fe30a74c5da461bc26d1566d018d88e0ffc5f7e5e007d815ef2f0949",
+      "size": 28107136,
+      "sha256": "7b7f7d9c1c97af489c630fc3fd2b9a25fa33b3e0fd6add2ef73aef2d6417b3f0",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-portraits.pck",
-        "size": 6354352,
-        "sha256": "8c5cc82cc552c2b0d456425bcf8981bdcd1ef818b4c200f0812c713bd409246a"
+        "size": 6371648,
+        "sha256": "066a9d478881a7013faf1122361c103e6e3064451c0269f3cced8706b8bc23c9"
       }
     },
     {

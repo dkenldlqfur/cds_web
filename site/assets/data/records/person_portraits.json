@@ -265,6 +265,16 @@
       "id": 12052,
       "sex": 0,
       "resource": "res://assets/portraits/inspectors/joseon.png"
+    },
+    {
+      "id": 12053,
+      "sex": 0,
+      "resource": "res://assets/portraits/mamluk/qaitbay.png"
+    },
+    {
+      "id": 12054,
+      "sex": 0,
+      "resource": "res://assets/portraits/mamluk/qansuh-al-ghuri.png"
     }
   ]
 }

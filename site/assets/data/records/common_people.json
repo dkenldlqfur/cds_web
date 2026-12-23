@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "people": [],
+  "taverns": [],
+  "patrons": [
+    {
+      "id": 4094,
+      "name": "카이트 바이",
+      "portrait": 12053,
+      "previous_portrait": 12017,
+      "sex": 0,
+      "nationality": 26,
+      "occupation": 14,
+      "appearance_year_offset": -12,
+      "last_active_year": 1496,
+      "zodiac": 4,
+      "blood_type": 1,
+      "power": 91,
+      "city": 79,
+      "initial_facility": 2,
+      "funds_10000": 90,
+      "contract_factor": 65,
+      "preference_flags": 25,
+      "language_mask": 32
+    },
+    {
+      "id": 4095,
+      "name": "칸수 알 구리",
+      "portrait": 12054,
+      "previous_portrait": 12019,
+      "sex": 0,
+      "nationality": 26,
+      "occupation": 14,
+      "appearance_year_offset": 21,
+      "last_active_year": 1516,
+      "zodiac": 3,
+      "blood_type": 0,
+      "power": 85,
+      "city": 79,
+      "initial_facility": 2,
+      "funds_10000": 65,
+      "contract_factor": 70,
+      "preference_flags": 25,
+      "language_mask": 32
+    }
+  ],
+  "previous_ids": {
+    "people": {},
+    "taverns": {},
+    "patrons": {}
+  }
+}
