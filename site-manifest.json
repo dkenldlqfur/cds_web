@@ -1129,7 +1129,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54356,
-      "sha256": "30230903638f9b0b425a5c130490d5755337907dc4ea8889ef287458499adc75"
+      "sha256": "2a10b880fe86d5246536effbc536cd40035a316ae7da4f7130691f117dc70402"
     },
     {
       "path": "assets-misc.pck",
@@ -1179,12 +1179,12 @@
     {
       "path": "build-version.json",
       "size": 9605,
-      "sha256": "f6d8e8d977c2d91a4607a8b305a95e583ae9f772c82341adbbe43db06aacc1e0"
+      "sha256": "8cf9c2f6e0793bbab0d7a4e26c0750e1a42a97da89f055b008449823d99e6e06"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10756199,
-      "sha256": "5e0db0493769f8f34d8023b95d5ebfc5c052615cc13639ad0ca166c18141318a"
+      "size": 10759748,
+      "sha256": "e5b03b543e32a70a4fb3cca361003c480513d4b41fa4e1917822db0d97096a21"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1194,12 +1194,12 @@
     {
       "path": "game-data.pck",
       "size": 14351856,
-      "sha256": "94ab1c2283f41a0276e186189515ae4023175798b18c32eda50a6f1063e87ab2"
+      "sha256": "27866ed3b58fd89763770a764093833154e09d140c742b38187eca4b1c98146a"
     },
     {
       "path": "gameplay.pck",
-      "size": 2519516,
-      "sha256": "a88221d4546e6ff83d159bad06b4f65abb34efd8a046fe08eeb13f617ac0157e"
+      "size": 2520012,
+      "sha256": "c446953c1cc8d13c69f820faf6def425274a311802f2127658e79c0c52597c66"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1219,7 +1219,7 @@
     {
       "path": "index.html",
       "size": 92483,
-      "sha256": "8b929d1c864e3c1cfb8aa12e4f9fa9cfb914f5bb22826889f00809ce822563ce"
+      "sha256": "6b61e41c3a2ad012f238e2b5e2ea178d64ed92dc0c39a2cd6b884117760c7642"
     },
     {
       "path": "index.icon.png",
@@ -1234,7 +1234,7 @@
     {
       "path": "index.pck",
       "size": 24055576,
-      "sha256": "9761810f4b62e552902bd05045fd2e17f22ce2311b8b620dde645c1118d36f55"
+      "sha256": "02bd896bde47e36c673ad2b4f9d148d089bdad69ad0ec857afddb99c9ca20016"
     },
     {
       "path": "index.png",
