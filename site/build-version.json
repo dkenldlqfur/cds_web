@@ -1,25 +1,25 @@
 {
-  "version": "1.5.11",
+  "version": "1.5.12",
   "channel": "public",
-  "built_at": "2026-12-25T14:52:25.362357+00:00",
-  "pck_sha256": "02bd896bde47e36c673ad2b4f9d148d089bdad69ad0ec857afddb99c9ca20016",
+  "built_at": "2026-12-26T20:41:09.750832+00:00",
+  "pck_sha256": "3582ce4bc388270a14849a8556bca3782f2100149532ce6e8425731d355f4376",
   "packs": [
     {
       "url": "index.pck",
-      "size": 24055576,
-      "sha256": "02bd896bde47e36c673ad2b4f9d148d089bdad69ad0ec857afddb99c9ca20016",
+      "size": 24114904,
+      "sha256": "3582ce4bc388270a14849a8556bca3782f2100149532ce6e8425731d355f4376",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2520012,
-      "sha256": "c446953c1cc8d13c69f820faf6def425274a311802f2127658e79c0c52597c66",
+      "size": 2520108,
+      "sha256": "e6690e934b847b82a6778623be17eeeaf0f00a93df7f21fcf7ac98d286a0dbe3",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14351856,
-      "sha256": "27866ed3b58fd89763770a764093833154e09d140c742b38187eca4b1c98146a",
+      "size": 14354512,
+      "sha256": "06d34481a171b6234e3155f30037f2763d89db7cf484a0e0b943e9d64d50ca51",
       "deferred": false
     },
     {
@@ -176,13 +176,13 @@
     },
     {
       "url": "assets-evstill.pck",
-      "size": 10246736,
-      "sha256": "5c2cb17ddfe469659274ed58c3bc9ce3d870a749bdff718cbd54a061370ace72",
+      "size": 8887808,
+      "sha256": "4762ec263cd87eb634d7271c2416ce59df20f7f85e2ab2daca75675183755670",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-evstill.pck",
-        "size": 2857760,
-        "sha256": "c4ee15cbc98c1dadbd6cfb6af5fd12f8c631a40a5379e085fb36d4293314aca6"
+        "size": 3207360,
+        "sha256": "e5521b4ea2ea78136ff15dca57c6fc63a463387a12eb6b11e6fad457987b3d1c"
       }
     },
     {
@@ -290,5 +290,5 @@
       "deferred": true
     }
   ],
-  "native_sha256": "e5b03b543e32a70a4fb3cca361003c480513d4b41fa4e1917822db0d97096a21"
+  "native_sha256": "76d0e3ef590e1193501c136fec3d7eeb48da7d44bc97a433f2f51189e49af3dc"
 }

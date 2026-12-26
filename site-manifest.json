@@ -73,8 +73,8 @@
     },
     {
       "path": "assets/core/OCEAN.CDS",
-      "size": 1065709,
-      "sha256": "94a6a273afeb4b15e36dfc69ae3679d9c0dd37710c6216441332497dee3e6f1f"
+      "size": 1092976,
+      "sha256": "be70dd36f653b262d8c3cf091e9fe7b351a2558428263b0fa2d664c596293420"
     },
     {
       "path": "assets/core/PCQ.CDS",
@@ -134,7 +134,7 @@
     {
       "path": "assets/core/WORLD.CDS",
       "size": 6250000,
-      "sha256": "9767aae6ace8cebc22cde68a7139134d3724c9b5d6482627ce8af55a6bf30c35"
+      "sha256": "7286a473773fd72ca6ea2c157579e1d86bbed1f70438194b57aacc62904696fe"
     },
     {
       "path": "assets/data/achievements.json",
@@ -1103,8 +1103,8 @@
     },
     {
       "path": "assets-evstill.pck",
-      "size": 10246736,
-      "sha256": "5c2cb17ddfe469659274ed58c3bc9ce3d870a749bdff718cbd54a061370ace72"
+      "size": 8887808,
+      "sha256": "4762ec263cd87eb634d7271c2416ce59df20f7f85e2ab2daca75675183755670"
     },
     {
       "path": "assets-fighter.pck",
@@ -1128,8 +1128,8 @@
     },
     {
       "path": "assets-manifest.json",
-      "size": 54356,
-      "sha256": "2a10b880fe86d5246536effbc536cd40035a316ae7da4f7130691f117dc70402"
+      "size": 54355,
+      "sha256": "6bb2509d0803582784571e33da8aed9fcac17b614a7ca9b0babf601d51d8b715"
     },
     {
       "path": "assets-misc.pck",
@@ -1178,13 +1178,13 @@
     },
     {
       "path": "build-version.json",
-      "size": 9605,
-      "sha256": "8cf9c2f6e0793bbab0d7a4e26c0750e1a42a97da89f055b008449823d99e6e06"
+      "size": 9604,
+      "sha256": "8774405f8312e8734d6afa9b7ca2c108548ebeda7ea255e2058d66c922f13cd0"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10759748,
-      "sha256": "e5b03b543e32a70a4fb3cca361003c480513d4b41fa4e1917822db0d97096a21"
+      "size": 10761620,
+      "sha256": "76d0e3ef590e1193501c136fec3d7eeb48da7d44bc97a433f2f51189e49af3dc"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1193,13 +1193,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14351856,
-      "sha256": "27866ed3b58fd89763770a764093833154e09d140c742b38187eca4b1c98146a"
+      "size": 14354512,
+      "sha256": "06d34481a171b6234e3155f30037f2763d89db7cf484a0e0b943e9d64d50ca51"
     },
     {
       "path": "gameplay.pck",
-      "size": 2520012,
-      "sha256": "c446953c1cc8d13c69f820faf6def425274a311802f2127658e79c0c52597c66"
+      "size": 2520108,
+      "sha256": "e6690e934b847b82a6778623be17eeeaf0f00a93df7f21fcf7ac98d286a0dbe3"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1218,8 +1218,8 @@
     },
     {
       "path": "index.html",
-      "size": 92483,
-      "sha256": "6b61e41c3a2ad012f238e2b5e2ea178d64ed92dc0c39a2cd6b884117760c7642"
+      "size": 92482,
+      "sha256": "7ed0732d01cd1dd282f77a6a56f50229a7bb7c9aa914b87244feeffd6f37ba1f"
     },
     {
       "path": "index.icon.png",
@@ -1233,8 +1233,8 @@
     },
     {
       "path": "index.pck",
-      "size": 24055576,
-      "sha256": "02bd896bde47e36c673ad2b4f9d148d089bdad69ad0ec857afddb99c9ca20016"
+      "size": 24114904,
+      "sha256": "3582ce4bc388270a14849a8556bca3782f2100149532ce6e8425731d355f4376"
     },
     {
       "path": "index.png",
@@ -1318,8 +1318,8 @@
     },
     {
       "path": "mobile/assets-evstill.pck",
-      "size": 2857760,
-      "sha256": "c4ee15cbc98c1dadbd6cfb6af5fd12f8c631a40a5379e085fb36d4293314aca6"
+      "size": 3207360,
+      "sha256": "e5521b4ea2ea78136ff15dca57c6fc63a463387a12eb6b11e6fad457987b3d1c"
     },
     {
       "path": "mobile/assets-fighter.pck",
