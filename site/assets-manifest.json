@@ -290,8 +290,8 @@
     {
       "url": "assets/data/records/cities.json",
       "path": "/cds95/data/records/cities.json",
-      "size": 178237,
-      "sha256": "a125484f7bbacd80e7bd8361cc941506298c9025f1dd8ff74a83e8e4b0e1e809",
+      "size": 178241,
+      "sha256": "521943b4b0f35b9fb9cbd2fe5f3e2de168aff8059c38529b2d48452951f1c83f",
       "aliases": [],
       "deferred": false
     },
@@ -378,8 +378,8 @@
     {
       "url": "assets/data/records/nations.json",
       "path": "/cds95/data/records/nations.json",
-      "size": 18062,
-      "sha256": "43aff2177fbe506e71fa7113d8a93a5c0994883f85bed360093e7e8e9805ad61",
+      "size": 18312,
+      "sha256": "7eb61d94b98ee8d9f07d7e03d8d07cfa4d900fecfb1081a2ee46b70887467e9d",
       "aliases": [],
       "deferred": false
     },
@@ -1395,20 +1395,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 24119064,
-      "sha256": "b9720602831206d7c7aa8256288c03488b8509ba9a885f938b44b61ee517c4cb",
+      "size": 24121176,
+      "sha256": "5ebbce25e3de14bdde03b1aeb37d927bb241b0a8d951ae4879cbf61e6d92c59d",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2521548,
-      "sha256": "2a1b4c76818b212a0174c4fe13e8628259e2308160d743d28d03936710fcc3de",
+      "size": 2521644,
+      "sha256": "0afc23377a18e6c1bfe15c07fb1331c1880747d21551912691d6a1ab0ecb0d8c",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14453280,
-      "sha256": "a77b4ee1570dc5cd7e586cda7e3527e04566c55672b628b5cae2949d6dd4222b",
+      "size": 14457456,
+      "sha256": "fb5935aa1004ba005254c9593dfa70c7da65ddc5b41d7997797eb1a8f47fa2ac",
       "deferred": false
     },
     {

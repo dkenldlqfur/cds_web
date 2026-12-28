@@ -705,6 +705,15 @@
       "religion_culture_group": 8,
       "initial_existence_state": 1,
       "initial_access_restriction": 0
+    },
+    {
+      "id": 78,
+      "name_key": "nation.burgundian_netherlands.name",
+      "language": 3,
+      "capital_city": 25,
+      "religion_culture_group": 0,
+      "initial_existence_state": 1,
+      "initial_access_restriction": 0
     }
   ]
 }
