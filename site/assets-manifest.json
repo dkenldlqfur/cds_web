@@ -52,8 +52,8 @@
     {
       "url": "assets/core/HISTCHR.CDS",
       "path": "/cds95/HISTCHR.CDS",
-      "size": 17983,
-      "sha256": "fb111aae28b7fa05949d07dd8044301028ee12d4ddc8401cb630f52d03881f98",
+      "size": 18011,
+      "sha256": "9d7e5d97092cd641d92d8c158ebde9fc1a34ce063320a194debace5d93604b95",
       "aliases": [],
       "deferred": false
     },
@@ -386,16 +386,16 @@
     {
       "url": "assets/data/records/patrons.json",
       "path": "/cds95/data/records/patrons.json",
-      "size": 35696,
-      "sha256": "cdab531b07ffca9e80adea31c08034bc94966ed4595b707a46586ecc5dd1df58",
+      "size": 35672,
+      "sha256": "9627d0bb9f8dba6bbc613c3473dde60933da1b5cc2a6e433acc1100f4bb81c31",
       "aliases": [],
       "deferred": false
     },
     {
       "url": "assets/data/records/people.json",
       "path": "/cds95/data/records/people.json",
-      "size": 293571,
-      "sha256": "cf19e774353663bdebae6c6440a3f77f87bb172099bc40dbd8002538d015a5c2",
+      "size": 293572,
+      "sha256": "a73967c504c1cbe6b28098e83d9c3d4110a07ff33e9691487a38487c5365edcb",
       "aliases": [],
       "deferred": false
     },
@@ -1395,20 +1395,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 24121176,
-      "sha256": "5ebbce25e3de14bdde03b1aeb37d927bb241b0a8d951ae4879cbf61e6d92c59d",
+      "size": 24121512,
+      "sha256": "d460350c02fbbf3a21a2a3c6d745a6b9ef741feb5788a78f11a211a30b4349d4",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
       "size": 2521644,
-      "sha256": "0afc23377a18e6c1bfe15c07fb1331c1880747d21551912691d6a1ab0ecb0d8c",
+      "sha256": "126f3566495d17e3c4d244e4ff206f2af91ba877ec6362da80088be919120394",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14457456,
-      "sha256": "fb5935aa1004ba005254c9593dfa70c7da65ddc5b41d7997797eb1a8f47fa2ac",
+      "size": 14460240,
+      "sha256": "0392f06d63e0e14554b124fb424989cf13bc787357239dd2ed6c723401fcb3e3",
       "deferred": false
     },
     {
