@@ -4353,7 +4353,7 @@
       "event_available": 1,
       "required_travel_mode": 1,
       "event_mode": 1,
-      "item": 165,
+      "item": -1,
       "linked_city": -1,
       "script_id": 179,
       "bounds": [

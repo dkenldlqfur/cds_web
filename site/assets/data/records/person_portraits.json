@@ -275,6 +275,16 @@
       "id": 12054,
       "sex": 0,
       "resource": "res://assets/portraits/mamluk/qansuh-al-ghuri.png"
+    },
+    {
+      "id": 12055,
+      "sex": 0,
+      "resource": "res://assets/portraits/ituri/efe-chief.png"
+    },
+    {
+      "id": 12056,
+      "sex": 0,
+      "resource": "res://assets/portraits/story/esteban.png"
     }
   ]
 }
