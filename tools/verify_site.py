@@ -27,7 +27,7 @@ def main():
         assert len(data) == item['size'], item['path']
         assert hashlib.sha256(data).hexdigest() == item['sha256'], item['path']
         assert len(data) < 100 * 1024 * 1024 or item['path'] in reassembled, 'File exceeds GitHub repository limit'
-        assert not path.name.upper().startswith(('SAVEDATA', 'ACCDATA', 'UTF8-NAMES')), 'Personal save, name registry or backup file'
+        assert not path.name.upper().startswith(('SAVEDATA', 'ACCDATA', 'SAVE-CLOUD.JSON', 'UTF8-NAMES')), 'Personal save, cloud settings, name registry or backup file'
         total += len(data)
     actual = {path.relative_to(SITE).as_posix() for path in SITE.rglob('*') if path.is_file()}
     assert expected == actual, 'Published file set differs from verified manifest'
@@ -35,7 +35,8 @@ def main():
     assert not any(PurePosixPath(name).name.lower() in retired for name in actual), 'Standalone catalog or retired archive in site'
     assert total < 1024 ** 3, 'Site exceeds GitHub Pages size limit'
     for name in ('index.html', 'index.js', 'index.wasm', 'index.side.wasm', 'cds_native.web.wasm',
-                 'index.pck', 'assets-manifest.json', 'isolation-sw.js', 'discovery-video-worker.js', '.nojekyll'):
+                 'index.pck', 'assets-manifest.json', 'isolation-sw.js', 'discovery-video-worker.js',
+                 'google-drive-connect.html', '.nojekyll'):
         assert name in expected, name
     assert (SITE / 'index.wasm').read_bytes()[:4] == b'\0asm'
     assets = json.loads((SITE / 'assets-manifest.json').read_text(encoding='utf-8'))

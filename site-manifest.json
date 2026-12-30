@@ -1088,13 +1088,13 @@
     },
     {
       "path": "assets-dstill.001.pck",
-      "size": 33363460,
-      "sha256": "3cb0cb4c650215f68e54a4a3bb611e2b5dcaa0fc48da258ca283418bdf628d23"
+      "size": 33393764,
+      "sha256": "9d6e8b9643695f1ee9c977bfdd0c7c63237ede24610a5bf566124b0024ccaac8"
     },
     {
       "path": "assets-dstill.002.pck",
-      "size": 9579884,
-      "sha256": "05a02f18829b129d6ac3c7c1887bd48d17cc5f8472bb2a72334298fd3ea20e01"
+      "size": 9753476,
+      "sha256": "8bed9347e7d6cf45a1a24cae76bf3a75ca62fe55828478cf3e542da6b6b04c97"
     },
     {
       "path": "assets-evanime.pck",
@@ -1129,7 +1129,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54355,
-      "sha256": "35e9292ce3c273cd3673d2fd37fe12e056f2ebb35b9efe90760bbf8952f639e2"
+      "sha256": "457f14e2db54024b6bb4d6642b325905f9fb33823aed3e3a12d382da73b4169b"
     },
     {
       "path": "assets-misc.pck",
@@ -1178,13 +1178,13 @@
     },
     {
       "path": "build-version.json",
-      "size": 9604,
-      "sha256": "cf59fef6389550e99a2cea57c3f4d3e530bf830c2c618cd6141f582bf4f8ed71"
+      "size": 9603,
+      "sha256": "882c6cd16e24faa72811ab39ad0b4cb05dfb74c8cfb57af26b286c1fd1f3adf8"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10770188,
-      "sha256": "16b70eb35554ad66a429502eafa82062a5054d53623150c4a20d545f3d6bb19d"
+      "size": 10879459,
+      "sha256": "bfbfdcf60c6c590f441f60c634f1cd0f06736b7eacccc728b9cf615b4adfc17f"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1193,13 +1193,18 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14460240,
-      "sha256": "fc8bf3b346e3798c0bc587b7e95e86a8f7b2df7f6d83a67bdfee56883dbccb78"
+      "size": 14461832,
+      "sha256": "f867afba21c17fa312b5089a94ff5ec6e1fab5012f446ecd6c4c209fed765625"
     },
     {
       "path": "gameplay.pck",
-      "size": 2521644,
-      "sha256": "0ae0c637fdfd5a033e9ebc5d81bdfd199af709d84c73b636ed8bdd956cf72564"
+      "size": 2639996,
+      "sha256": "251de1d0a4d113416c925aad154edc160a15e1325155d821ef3bd3b8b26e8a59"
+    },
+    {
+      "path": "google-drive-connect.html",
+      "size": 4666,
+      "sha256": "6b3064dafebb6c8ab644386a061ace4a080fd0688cd45953f015e64183ead96f"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1219,7 +1224,7 @@
     {
       "path": "index.html",
       "size": 92482,
-      "sha256": "36e70e3c7527381bb6fa79fac59a00756363da0c81a952a6ce03b1ce049c4073"
+      "sha256": "dc50410bd5f6e82847b8e62a840e085adf0925b791ab43f050c95409e24fe259"
     },
     {
       "path": "index.icon.png",
@@ -1233,8 +1238,8 @@
     },
     {
       "path": "index.pck",
-      "size": 24121512,
-      "sha256": "41d8dd09a96c92fb484d25929ac9cddc17b966d6138523eed67ba8096691985b"
+      "size": 24131736,
+      "sha256": "bd74c19035055b10a76d193820ad9e773dd1dfdab5285b4bb39bf5ab0f45246a"
     },
     {
       "path": "index.png",
@@ -1253,8 +1258,8 @@
     },
     {
       "path": "isolation-sw.js",
-      "size": 3441,
-      "sha256": "22a16433ffcd1c12e7e47244a25f8b561c590a1ef6cca80aadfa8863a4ed05ab"
+      "size": 4043,
+      "sha256": "091fa4a366cdfbe763ed5a1a403e2abb6472b5d61c4106c4d87e13fae44ed8a8"
     },
     {
       "path": "LICENSE.DroidSans.txt",
@@ -1303,13 +1308,13 @@
     },
     {
       "path": "mobile/assets-dstill.001.pck",
-      "size": 10669364,
-      "sha256": "6a114cd6949d77eb65c661604e78d6aa3ed4c32d179143151c35c96022fe06e5"
+      "size": 10670260,
+      "sha256": "3cd9c096fe481009d6e14c4bca2e649a2e87b174de7797d5ab13044609a33039"
     },
     {
       "path": "mobile/assets-dstill.002.pck",
-      "size": 3047964,
-      "sha256": "f4ea679691538d7975e0af1c2da4c645e2b40e826144f54da02802bf9d4b5cee"
+      "size": 3212116,
+      "sha256": "91e2a7440fd5b9e460221d9facfcd39ef07a72f2bdae18f2de243b28129e9a38"
     },
     {
       "path": "mobile/assets-evanime.pck",

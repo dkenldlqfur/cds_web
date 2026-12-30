@@ -62,6 +62,17 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin) return;
   if (request.cache === 'only-if-cached' && request.mode !== 'same-origin') return;
   const scope = new URL(self.registration.scope);
+  // GIS uses its own popup. Only this standalone login page may open it
+  // without the game's cross-origin isolation requirements.
+  if (url.pathname === scope.pathname + 'google-drive-connect.html') {
+    event.respondWith(fetch(request, {cache: 'no-store'}).then(response => {
+      const headers = new Headers(response.headers);
+      headers.set('Cross-Origin-Opener-Policy', 'same-origin-allow-popups');
+      headers.delete('Cross-Origin-Embedder-Policy');
+      return new Response(response.body, {status: response.status, statusText: response.statusText, headers});
+    }));
+    return;
+  }
   const isPack = url.pathname.startsWith(scope.pathname) && packName.test(url.pathname.slice(scope.pathname.length));
   // Send recovery ranges directly to the server. Do not clone or wrap their streams.
   if (isPack && request.headers.has('Range')) return;

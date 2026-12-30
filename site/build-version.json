@@ -1,25 +1,25 @@
 {
-  "version": "1.5.16",
+  "version": "1.6.0",
   "channel": "public",
-  "built_at": "2026-12-29T01:18:47.408296+00:00",
-  "pck_sha256": "41d8dd09a96c92fb484d25929ac9cddc17b966d6138523eed67ba8096691985b",
+  "built_at": "2026-12-30T18:29:05.157014+00:00",
+  "pck_sha256": "bd74c19035055b10a76d193820ad9e773dd1dfdab5285b4bb39bf5ab0f45246a",
   "packs": [
     {
       "url": "index.pck",
-      "size": 24121512,
-      "sha256": "41d8dd09a96c92fb484d25929ac9cddc17b966d6138523eed67ba8096691985b",
+      "size": 24131736,
+      "sha256": "bd74c19035055b10a76d193820ad9e773dd1dfdab5285b4bb39bf5ab0f45246a",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2521644,
-      "sha256": "0ae0c637fdfd5a033e9ebc5d81bdfd199af709d84c73b636ed8bdd956cf72564",
+      "size": 2639996,
+      "sha256": "251de1d0a4d113416c925aad154edc160a15e1325155d821ef3bd3b8b26e8a59",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14460240,
-      "sha256": "fc8bf3b346e3798c0bc587b7e95e86a8f7b2df7f6d83a67bdfee56883dbccb78",
+      "size": 14461832,
+      "sha256": "f867afba21c17fa312b5089a94ff5ec6e1fab5012f446ecd6c4c209fed765625",
       "deferred": false
     },
     {
@@ -143,24 +143,24 @@
     },
     {
       "url": "assets-dstill.001.pck",
-      "size": 33363460,
-      "sha256": "3cb0cb4c650215f68e54a4a3bb611e2b5dcaa0fc48da258ca283418bdf628d23",
+      "size": 33393764,
+      "sha256": "9d6e8b9643695f1ee9c977bfdd0c7c63237ede24610a5bf566124b0024ccaac8",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-dstill.001.pck",
-        "size": 10669364,
-        "sha256": "6a114cd6949d77eb65c661604e78d6aa3ed4c32d179143151c35c96022fe06e5"
+        "size": 10670260,
+        "sha256": "3cd9c096fe481009d6e14c4bca2e649a2e87b174de7797d5ab13044609a33039"
       }
     },
     {
       "url": "assets-dstill.002.pck",
-      "size": 9579884,
-      "sha256": "05a02f18829b129d6ac3c7c1887bd48d17cc5f8472bb2a72334298fd3ea20e01",
+      "size": 9753476,
+      "sha256": "8bed9347e7d6cf45a1a24cae76bf3a75ca62fe55828478cf3e542da6b6b04c97",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-dstill.002.pck",
-        "size": 3047964,
-        "sha256": "f4ea679691538d7975e0af1c2da4c645e2b40e826144f54da02802bf9d4b5cee"
+        "size": 3212116,
+        "sha256": "91e2a7440fd5b9e460221d9facfcd39ef07a72f2bdae18f2de243b28129e9a38"
       }
     },
     {
@@ -290,5 +290,5 @@
       "deferred": true
     }
   ],
-  "native_sha256": "16b70eb35554ad66a429502eafa82062a5054d53623150c4a20d545f3d6bb19d"
+  "native_sha256": "bfbfdcf60c6c590f441f60c634f1cd0f06736b7eacccc728b9cf615b4adfc17f"
 }
