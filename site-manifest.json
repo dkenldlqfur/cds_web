@@ -1129,7 +1129,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54355,
-      "sha256": "457f14e2db54024b6bb4d6642b325905f9fb33823aed3e3a12d382da73b4169b"
+      "sha256": "0cda2e7f1545b89beba3010cf7453d1d476a2444f83fdde36b50d85f44d74f6d"
     },
     {
       "path": "assets-misc.pck",
@@ -1179,7 +1179,7 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "882c6cd16e24faa72811ab39ad0b4cb05dfb74c8cfb57af26b286c1fd1f3adf8"
+      "sha256": "db40d7979bd912fbdd56f8b7313a76d133901c6b0e7af98a003a299446eb2e2c"
     },
     {
       "path": "cds_native.web.wasm",
@@ -1194,12 +1194,12 @@
     {
       "path": "game-data.pck",
       "size": 14461832,
-      "sha256": "f867afba21c17fa312b5089a94ff5ec6e1fab5012f446ecd6c4c209fed765625"
+      "sha256": "7d46ac3f4e9803b901300fd4e143d52cab73f3d17b7ed82b3f17f3899a5bd366"
     },
     {
       "path": "gameplay.pck",
-      "size": 2639996,
-      "sha256": "251de1d0a4d113416c925aad154edc160a15e1325155d821ef3bd3b8b26e8a59"
+      "size": 2640140,
+      "sha256": "6761530bbbb4cb853c006415313e4ed2cca541b149d5fab231b41cd7da0eb127"
     },
     {
       "path": "google-drive-connect.html",
@@ -1224,7 +1224,7 @@
     {
       "path": "index.html",
       "size": 92482,
-      "sha256": "dc50410bd5f6e82847b8e62a840e085adf0925b791ab43f050c95409e24fe259"
+      "sha256": "04531e990ffc843b838caf1d4293d9f93a37eedfe0a3610121bf836828ab8ffe"
     },
     {
       "path": "index.icon.png",
@@ -1239,7 +1239,7 @@
     {
       "path": "index.pck",
       "size": 24131736,
-      "sha256": "bd74c19035055b10a76d193820ad9e773dd1dfdab5285b4bb39bf5ab0f45246a"
+      "sha256": "f52e8cf3e3b863fb330987beb1270d6ddfd670fc7ff85ecaa3409bb3150634ff"
     },
     {
       "path": "index.png",
