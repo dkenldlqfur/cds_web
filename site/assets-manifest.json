@@ -1395,20 +1395,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 24140568,
-      "sha256": "648e02b34011c17cd7505710d52e5a5f5a683e94b475e062032952dc8f582519",
+      "size": 24141832,
+      "sha256": "6edcae33ab66dd2fda4bd00aa276271902f8a84f47bbdb8a43e21230f1d34623",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2669964,
-      "sha256": "831565db30cb324f52a3096edda74f80c9809f976d2372383f419b6bdf15ffe8",
+      "size": 2700256,
+      "sha256": "40e44553cb79af500671c8482fa261772f5d6e349f268c04387b82e3b45d7cec",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 14463832,
-      "sha256": "5b2e050d49959e98d804da41c95a2a8fdef7dc02ca74f65ebb725f0dab54ed8a",
+      "sha256": "babc3dc2e6e821657cb86e4621964d7b6fbfbe74ba58345dc10958dccb7c3666",
       "deferred": false
     },
     {
@@ -1662,8 +1662,8 @@
     },
     {
       "url": "assets-world-city.pck",
-      "size": 14808,
-      "sha256": "3df3fab81fb69502ed01e16b42269ab3ac85235896771e542ad5584c11e95cc4",
+      "size": 15740,
+      "sha256": "307f1a04171bb6e2210e33b5ec76546cd48ed6e4d0c30ce6c694902b6890cd60",
       "deferred": false
     },
     {

@@ -1129,7 +1129,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54355,
-      "sha256": "336b6855f3547559983a42e0cb73d013e73edee727b05b20d29a02543c34ccef"
+      "sha256": "0797f8bc830d47697be0dd8423fbda5da9c5bdaa80b550be32b5bb0a5ecb5784"
     },
     {
       "path": "assets-misc.pck",
@@ -1168,8 +1168,8 @@
     },
     {
       "path": "assets-world-city.pck",
-      "size": 14808,
-      "sha256": "3df3fab81fb69502ed01e16b42269ab3ac85235896771e542ad5584c11e95cc4"
+      "size": 15740,
+      "sha256": "307f1a04171bb6e2210e33b5ec76546cd48ed6e4d0c30ce6c694902b6890cd60"
     },
     {
       "path": "assets-world-map.pck",
@@ -1179,12 +1179,12 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "c538880c898c36ee1dd9fb5b5390701530c3a02fe407e1e92835724962fe4abd"
+      "sha256": "182c2c077024af2707345b2b2fb8eac3f718514d7736b9158ad964fcbe9824de"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10935545,
-      "sha256": "0e1d8eb897ddb59a3c894f8552c038b13ab927548898d669691b660e5f41a8db"
+      "size": 11000178,
+      "sha256": "db97de15b3191011bde3b4cd372457f1c3022c9d5ac61ea4df49027a3ddc84fe"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1194,12 +1194,12 @@
     {
       "path": "game-data.pck",
       "size": 14463832,
-      "sha256": "5b2e050d49959e98d804da41c95a2a8fdef7dc02ca74f65ebb725f0dab54ed8a"
+      "sha256": "babc3dc2e6e821657cb86e4621964d7b6fbfbe74ba58345dc10958dccb7c3666"
     },
     {
       "path": "gameplay.pck",
-      "size": 2669964,
-      "sha256": "831565db30cb324f52a3096edda74f80c9809f976d2372383f419b6bdf15ffe8"
+      "size": 2700256,
+      "sha256": "40e44553cb79af500671c8482fa261772f5d6e349f268c04387b82e3b45d7cec"
     },
     {
       "path": "google-drive-connect.html",
@@ -1224,7 +1224,7 @@
     {
       "path": "index.html",
       "size": 92482,
-      "sha256": "5479985bdbff8fc3fc1a05d9090d1f5272d63ccc868e334da74e217e8ebeffc8"
+      "sha256": "52615d07144016cfb004555e893ed1be7e0d2a144c072d15c8e35e0ed59ecfcf"
     },
     {
       "path": "index.icon.png",
@@ -1238,8 +1238,8 @@
     },
     {
       "path": "index.pck",
-      "size": 24140568,
-      "sha256": "648e02b34011c17cd7505710d52e5a5f5a683e94b475e062032952dc8f582519"
+      "size": 24141832,
+      "sha256": "6edcae33ab66dd2fda4bd00aa276271902f8a84f47bbdb8a43e21230f1d34623"
     },
     {
       "path": "index.png",
